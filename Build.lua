@@ -1,4 +1,4 @@
-workspace "ProjectTemplate"
+workspace "Nexus"
     architecture "x64"
     configurations { "Debug", "Release" }
     startproject "App"
@@ -8,7 +8,8 @@ workspace "ProjectTemplate"
 
     filter "system:windows"
         systemversion "latest"
+        buildoptions {"/utf-8"}
 
 -- Include sub-folders scripts
-include "core/Core.lua"
+include "Core/Core.lua"
 include "App/App.lua"

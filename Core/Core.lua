@@ -1,4 +1,4 @@
-project "Core"
+project "Nexus-Core"
     kind "SharedLib"
     language "C++"
     cppdialect "C++20"
@@ -13,11 +13,13 @@ project "Core"
     }
 
     includedirs {
-        "src"
+        "src",
+        "vendor/spdlog/include"
     }
 
     defines {
-        "CORE_BUILD_DLL"
+        "NX_PLATFORM_WINDOWS",
+        "NX_BUILD_DLL"
     }
 
     filter "configurations:Debug"

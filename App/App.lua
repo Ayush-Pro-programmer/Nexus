@@ -1,4 +1,4 @@
-project "App"
+project "Nexus-App"
     kind "ConsoleApp"
     language "C++"
     cppdialect "C++20"
@@ -13,15 +13,20 @@ project "App"
     }
 
     includedirs {
-        "../Core/src"
+        "../Core/src",
+        "../Core/vendor/spdlog/include"
+    }
+
+    defines {
+        "NX_PLATFORM_WINDOWS"
     }
 
     links {
-        "Core"
+        "Nexus-Core"
     }
 
     dependson {
-        "Core"
+        "Nexus-Core"
     }
 
     filter "configurations:Debug"
