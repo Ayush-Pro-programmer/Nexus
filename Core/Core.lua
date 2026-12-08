@@ -7,6 +7,9 @@ project "Nexus-Core"
     targetdir (output_bin)
     objdir (output_int)
 
+    pchheader "nxpch.h"
+    pchsource "src/nxpch.cpp"
+
     files {
         "src/**.h",
         "src/**.cpp"

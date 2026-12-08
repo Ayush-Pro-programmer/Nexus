@@ -3,8 +3,6 @@
 #include "Core.h"
 #include "spdlog/spdlog.h"
 
-#include <memory>
-
 namespace Nexus {
 
 	class NEXUS_API Logger
